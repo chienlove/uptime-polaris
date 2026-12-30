@@ -10,6 +10,19 @@
     "SetupConfiguration": { "type": "durable-object", "state": "deleted" }
   },
   "analytics": { "binding": "ANALYTICS_SQL" },
+  "kv_namespaces": [
+    { "binding": "CONFIG", "id": "a60821878cb8401a983c717c3ee5cf79" }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "uptime-polaris-db",
+      "database_id": "2d94dea8-0fdf-40eb-a97e-56d869c2cfbe"
+    }
+  ],
+  "analytics_engine_datasets": [
+    { "binding": "UPTIME", "dataset": "uptime_polaris" }
+  ],
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
